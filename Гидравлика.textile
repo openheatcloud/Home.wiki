@@ -1,3 +1,6 @@
 В основе гидравлических расчетов теплосетей лежат несколько теоретических оснований разной степени сложности и применимости.
 Обычно рассказы о гидравлике (гидродинамике) начинаются с введения уравнения Бернулли:
 <a href="https://www.codecogs.com/eqnedit.php?latex=\frac{\rho&space;v^2}{2}&plus;\rho&space;gh&plus;p=0" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{\rho&space;v^2}{2}&plus;\rho&space;gh&plus;p=0" title="\frac{\rho v^2}{2}+\rho gh+p=0" /></a>
+Это уравнение сохранения энергии для идеальной (без трения) несжимаемой (плотность не зависит от давления) жидкости.
+Насчет несжимаемости - так мы и будем всегда считать. 
+!https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD_%D0%94%D0%B0%D1%80%D1%81%D0%B8#/media/File:BernoullisLawDerivationDiagram.svg(Картинка про жидкость)!
