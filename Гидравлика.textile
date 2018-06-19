@@ -1,6 +1,8 @@
 В основе гидравлических расчетов теплосетей лежат несколько теоретических оснований разной степени сложности и применимости.
 Обычно рассказы о гидравлике (гидродинамике) начинаются с введения уравнения Бернулли:
-<a href="https://www.codecogs.com/eqnedit.php?latex=\frac{\rho&space;v^2}{2}&plus;\rho&space;gh&plus;p=0" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{\rho&space;v^2}{2}&plus;\rho&space;gh&plus;p=0" title="\frac{\rho v^2}{2}+\rho gh+p=0" /></a>
+<a href="https://www.codecogs.com/eqnedit.php?latex=\frac{\rho&space;v^2}{2}&plus;\rho&space;gh&plus;p=const" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{\rho&space;v^2}{2}&plus;\rho&space;gh&plus;p=const" title="\frac{\rho v^2}{2}+\rho gh+p=const" /></a>
 Это уравнение сохранения энергии для идеальной (без трения) несжимаемой (плотность не зависит от давления) жидкости.
 Насчет несжимаемости - так мы и будем всегда считать. 
 !https://upload.wikimedia.org/wikipedia/commons/a/a8/BernoullisLawDerivationDiagram.png(Картинка про жидкость)!
+Для вязкой жидкости используется уравнение Навье-Стокса:
+<a href="https://www.codecogs.com/eqnedit.php?latex=\frac{\partial&space;u}{\partial&space;t}&plus;\left&space;(&space;u&space;\bigtriangledown&space;\right&space;)u-\nu&space;\bigtriangledown^2u=-\bigtriangledown&space;h" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{\partial&space;u}{\partial&space;t}&plus;\left&space;(&space;u&space;\bigtriangledown&space;\right&space;)u-\nu&space;\bigtriangledown^2u=-\bigtriangledown&space;h" title="\frac{\partial u}{\partial t}+\left ( u \bigtriangledown \right )u-\nu \bigtriangledown^2u=-\bigtriangledown h" /></a>
