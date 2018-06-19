@@ -1,4 +1,4 @@
 В основе гидравлических расчетов теплосетей лежат несколько теоретических оснований разной степени сложности и применимости.
 Обычно рассказы о гидравлике (гидродинамике) начинаются с введения уравнения Бернулли:
-<a href="https://www.codecogs.com/eqnedit.php?latex=E=mc^2" target="_blank"><img src="https://latex.codecogs.com/gif.latex?0=\ro v^2/2" title="E=mc^2" /></a>
+<a href="https://www.codecogs.com/eqnedit.php?latex=0=\ro v^2/2" target="_blank"><img src="https://latex.codecogs.com/gif.latex?0=\ro v^2/2" title="0=\ro v^2/2" /></a>
 $$\ro v^2/2$$
