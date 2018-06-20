@@ -33,3 +33,20 @@
 Второе выражение применяется при Re>Re_cr - с этого значения величина поправки становится меньше 3%.
 * Прандтля-Никурадзе - формула для Re>Re_cr
 <a href="https://www.codecogs.com/eqnedit.php?latex=\lambda&space;=\left&space;(&space;1,14&space;&plus;&space;2lg&space;\frac{D}{K_e}&space;\right&space;)^{-2}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\lambda&space;=\left&space;(&space;1,14&space;&plus;&space;2lg&space;\frac{D}{K_e}&space;\right&space;)^{-2}" title="\lambda =\left ( 1,14 + 2lg \frac{D}{K_e} \right )^{-2}" /></a>
+Исследованиями Ф.А. Шевелева установлено, что квадратичная область в водопроводных трубах наступает при скорости движения жидкости V > 1,2 м/с. До этой скорости необходимо вносить поправку, которая затабулирована в таблицах Шевелева по коэффициенту А.
+Этот коэффициент используется для перехода от выражения падения давления через скорость воды к выражению через расход.
+Объемный расход воды связан со скоростью понятным образом:
+<a href="https://www.codecogs.com/eqnedit.php?latex=v=\frac{4V}{\pi&space;D^2}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?v=\frac{4V}{\pi&space;D^2}" title="v=\frac{4V}{\pi D^2}" /></a>
+Тогда подставляя вместо скорости объемный расход в уравнение Дарси, получим
+<a href="https://www.codecogs.com/eqnedit.php?latex=\Delta&space;h=\frac{8\lambda&space;LV^2}{\pi^2&space;gD^5}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\Delta&space;h=\frac{8\lambda&space;LV^2}{\pi^2&space;gD^5}" title="\Delta h=\frac{8\lambda LV^2}{\pi^2 gD^5}" /></a>
+Обозначим за А комбинацию
+<a href="https://www.codecogs.com/eqnedit.php?latex=A=\frac{8\lambda}{\pi^2&space;gD^5}=\frac{8\cdot&space;0.11\cdot&space;K_e^{0.25}}{\pi^2&space;gD^{5.25}}=0.909&space;\frac{K_e^{0.25}}{D^{5.25}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?A=\frac{8\lambda}{\pi^2&space;gD^5}=\frac{8\cdot&space;0.11\cdot&space;K_e^{0.25}}{\pi^2&space;gD^{5.25}}=0.909&space;\frac{K_e^{0.25}}{D^{5.25}}" title="A=\frac{8\lambda}{\pi^2 gD^5}=\frac{8\cdot 0.11\cdot K_e^{0.25}}{\pi^2 gD^{5.25}}=0.08916/g \frac{K_e^{0.25}}{D^{5.25}}" /></a>
+Из таблиц Шевелева следует, что этот коэффициент равен A=0.08936/g. Здесь как раз учтена поправка к коэффициенту из-за не точной квадратичности трения. 
+Учитывая, что эквивалентная шероховатость труб на практике известна с точностью до порядка, можно сделать вывод, что полезным результатом данной страницы являются:
+* Степень зависимости сопротивления от диаметра трубы
+* Квадратичная зависимость от расхода
+* Порядок величины коэффициента
+Получающийся закон падения давления в зависимости от расхода для участков тепловой сети можно записать как
+<a href="https://www.codecogs.com/eqnedit.php?latex=\Delta&space;h=sH*V^2" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\Delta&space;h=sH*V^2" title="\Delta h=sH*V^2" /></a>
+где 
+<a href="https://www.codecogs.com/eqnedit.php?latex=sH=\frac{A}{g}\frac{K_e^{0.25}}{D^{5.25}}=0.0091\frac{K_e^{0.25}}{D^{5.25}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?sH=\frac{A}{g}\frac{K_e^{0.25}}{D^{5.25}}=0.0091\frac{K_e^{0.25}}{D^{5.25}}" title="sH=\frac{A}{g}\frac{K_e^{0.25}}{D^{5.25}}=0.0091\frac{K_e^{0.25}}{D^{5.25}}" /></a>
