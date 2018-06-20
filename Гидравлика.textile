@@ -20,8 +20,7 @@
 В этой области потери давления оказываются пропорциональны скорости, поскольку число Рейнольдса само пропорционально скорости.
 В случае движения воды в трубе диаметром 100 мм
 <a href="https://www.codecogs.com/eqnedit.php?latex=Re=\frac{vD\rho&space;}{\mu&space;}=\left&space;(&space;1&space;m/s&space;\right&space;)\left&space;(&space;0.1&space;m&space;\right&space;)\left&space;(&space;10^3&space;kg/m^3&space;\right&space;)/\left&space;(&space;5\cdot&space;10^{-4}&space;kg\cdot&space;s/m\cdot&space;s^2&space;\right&space;)=2\cdot&space;10^5" target="_blank"><img src="https://latex.codecogs.com/gif.latex?Re=\frac{vD\rho&space;}{\mu&space;}=\left&space;(&space;1&space;m/s&space;\right&space;)\left&space;(&space;0.1&space;m&space;\right&space;)\left&space;(&space;10^3&space;kg/m^3&space;\right&space;)/\left&space;(&space;5\cdot&space;10^{-4}&space;kg\cdot&space;s/m\cdot&space;s^2&space;\right&space;)=2\cdot&space;10^5" title="Re=\frac{vD\rho }{\mu }=\left ( 1 m/s \right )\left ( 0.1 m \right )\left ( 10^3 kg/m^3 \right )/\left ( 5\cdot 10^{-4} kg\cdot s/m\cdot s^2 \right )=2\cdot 10^5" /></a>
-Здесь значение динамической вязкости выбрано равным 0,0005 Па*с. Оно достаточно сильно зависит от температуры воды:
-для 20&deg;C оно будет вдвое больше, для 120&deg;C - вдвое меньше.
+Здесь значение динамической вязкости выбрано равным 0,0005 Па*с. Оно достаточно сильно зависит от температуры воды: для 20&deg;C оно будет вдвое больше, для 120&deg;C - вдвое меньше.
 Предельное число Рейнольдса, определяющее переход к квадратичной зависимости от скорости
 <a href="https://www.codecogs.com/eqnedit.php?latex=Re_{cr}=560\frac{D}{K_e}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?Re_{cr}=560\frac{D}{K_e}" title="Re_{cr}=560\frac{D}{K_e}" /></a>
 В случае с трубой 100 мм это будет
