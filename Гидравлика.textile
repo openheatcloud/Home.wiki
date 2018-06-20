@@ -13,5 +13,13 @@
 Коэффициенты для разных элементов являются тяжелым инженерным наследием и затабулированы в справочниках.
 Видно, что можно представить вклад местных сопротивлений в виде добавки эквивалентной длины трубопровода.
 Полученные зависимости потерь давления содержат в неявном виде дополнительные зависимости от параметров течения - при разных режимах они по-разному зависят от скорости.
-Для обобщения результатов используется число Рейнольдса:
+Для обобщения результатов используется автомодельный параметр - число Рейнольдса:
 <a href="https://www.codecogs.com/eqnedit.php?latex=Re=\frac{vD\rho&space;}{\mu&space;}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?Re=\frac{vD\rho&space;}{\mu&space;}" title="Re=\frac{vD\rho }{\mu }" /></a>
+При разных значения Re меняется зависимость коэффициентов. В области малых Re - при ламинарном течении 
+<a href="https://www.codecogs.com/eqnedit.php?latex=\lambda&space;=\frac{64}{Re}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\lambda&space;=\frac{64}{Re}" title="\lambda =\frac{64}{Re}" /></a>. В этой области потери давления оказываются пропорциональны скорости, поскольку число Рейнольдса само пропорционально скорости.
+Однако в случае движения воды в трубе диаметром 100 мм
+<a href="https://www.codecogs.com/eqnedit.php?latex=Re=\frac{vD\rho&space;}{\mu&space;}=\left&space;(&space;1&space;m/s&space;\right&space;)\left&space;(&space;0.1&space;m&space;\right&space;)\left&space;(&space;10^3&space;kg/m^3&space;\right&space;)/\left&space;(&space;5\cdot&space;10^{-4}&space;kg\cdot&space;s/m\cdot&space;s^2&space;\right&space;)=2\cdot&space;10^5" target="_blank"><img src="https://latex.codecogs.com/gif.latex?Re=\frac{vD\rho&space;}{\mu&space;}=\left&space;(&space;1&space;m/s&space;\right&space;)\left&space;(&space;0.1&space;m&space;\right&space;)\left&space;(&space;10^3&space;kg/m^3&space;\right&space;)/\left&space;(&space;5\cdot&space;10^{-4}&space;kg\cdot&space;s/m\cdot&space;s^2&space;\right&space;)=2\cdot&space;10^5" title="Re=\frac{vD\rho }{\mu }=\left ( 1 m/s \right )\left ( 0.1 m \right )\left ( 10^3 kg/m^3 \right )/\left ( 5\cdot 10^{-4} kg\cdot s/m\cdot s^2 \right )=2\cdot 10^5" /></a>
+Предельное число Рейнольдса, определяющее переход к квадратичной зависимости от скорости
+<a href="https://www.codecogs.com/eqnedit.php?latex=Re_{cr}=560\frac{D}{K_e}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?Re_{cr}=560\frac{D}{K_e}" title="Re_{cr}=560\frac{D}{K_e}" /></a>
+В случае с трубой 100 мм это будет
+<a href="https://www.codecogs.com/eqnedit.php?latex=Re_{cr}=\frac{56}{5\cdot&space;10^{-4}}=10^5" target="_blank"><img src="https://latex.codecogs.com/gif.latex?Re_{cr}=\frac{56}{5\cdot&space;10^{-4}}=10^5" title="Re_{cr}=\frac{56}{5\cdot 10^{-4}}=10^5" /></a>
