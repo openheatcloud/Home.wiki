@@ -30,7 +30,7 @@
 В практических расчетах применяются две формулы для расчета коэффициента трения в законе Дарси:
 * Альтшуля - приближенная формула для всего диапазона Re
 <a href="https://www.codecogs.com/eqnedit.php?latex=\lambda&space;=0,11&space;\left(&space;\frac{K_e}{D}&plus;\frac{68}{Re}&space;\right&space;)^{0.25}\approx&space;0,11&space;\left(&space;\frac{K_e}{D}&space;\right&space;)^{0.25}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\lambda&space;=0,11&space;\left(&space;\frac{K_e}{D}&plus;\frac{68}{Re}&space;\right&space;)^{0.25}\approx&space;0,11&space;\left(&space;\frac{K_e}{D}&space;\right&space;)^{0.25}" title="\lambda =0,11 \left( \frac{K_e}{D}+\frac{68}{Re} \right )^{0.25}\approx 0,11 \left( \frac{K_e}{D} \right )^{0.25}" /></a>
-Второе выражение применяется при Re>Re_cr - с этого значения величина поправки становится меньше 3%.
+Приближенное выражение без 68/Re применяется при Re>Re_cr - с этого значения величина поправки становится меньше 3%.
 * Прандтля-Никурадзе - формула для Re>Re_cr
 <a href="https://www.codecogs.com/eqnedit.php?latex=\lambda&space;=\left&space;(&space;1,14&space;&plus;&space;2lg&space;\frac{D}{K_e}&space;\right&space;)^{-2}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\lambda&space;=\left&space;(&space;1,14&space;&plus;&space;2lg&space;\frac{D}{K_e}&space;\right&space;)^{-2}" title="\lambda =\left ( 1,14 + 2lg \frac{D}{K_e} \right )^{-2}" /></a>
 Исследованиями Ф.А. Шевелева установлено, что квадратичная область в водопроводных трубах наступает при скорости движения жидкости V > 1,2 м/с. До этой скорости необходимо вносить поправку, которая затабулирована в таблицах Шевелева по коэффициенту А.
