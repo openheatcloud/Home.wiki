@@ -16,7 +16,8 @@
 Для обобщения результатов используется автомодельный параметр - число Рейнольдса:
 <a href="https://www.codecogs.com/eqnedit.php?latex=Re=\frac{vD\rho&space;}{\mu&space;}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?Re=\frac{vD\rho&space;}{\mu&space;}" title="Re=\frac{vD\rho }{\mu }" /></a>
 При разных значения Re меняется зависимость коэффициентов. В области малых Re - при ламинарном течении 
-<a href="https://www.codecogs.com/eqnedit.php?latex=\lambda&space;=\frac{64}{Re}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\lambda&space;=\frac{64}{Re}" title="\lambda =\frac{64}{Re}" /></a>. В этой области потери давления оказываются пропорциональны скорости, поскольку число Рейнольдса само пропорционально скорости.
+<a href="https://www.codecogs.com/eqnedit.php?latex=\lambda&space;=\frac{64}{Re}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\lambda&space;=\frac{64}{Re}" title="\lambda =\frac{64}{Re}" /></a>. 
+В этой области потери давления оказываются пропорциональны скорости, поскольку число Рейнольдса само пропорционально скорости.
 В случае движения воды в трубе диаметром 100 мм
 <a href="https://www.codecogs.com/eqnedit.php?latex=Re=\frac{vD\rho&space;}{\mu&space;}=\left&space;(&space;1&space;m/s&space;\right&space;)\left&space;(&space;0.1&space;m&space;\right&space;)\left&space;(&space;10^3&space;kg/m^3&space;\right&space;)/\left&space;(&space;5\cdot&space;10^{-4}&space;kg\cdot&space;s/m\cdot&space;s^2&space;\right&space;)=2\cdot&space;10^5" target="_blank"><img src="https://latex.codecogs.com/gif.latex?Re=\frac{vD\rho&space;}{\mu&space;}=\left&space;(&space;1&space;m/s&space;\right&space;)\left&space;(&space;0.1&space;m&space;\right&space;)\left&space;(&space;10^3&space;kg/m^3&space;\right&space;)/\left&space;(&space;5\cdot&space;10^{-4}&space;kg\cdot&space;s/m\cdot&space;s^2&space;\right&space;)=2\cdot&space;10^5" title="Re=\frac{vD\rho }{\mu }=\left ( 1 m/s \right )\left ( 0.1 m \right )\left ( 10^3 kg/m^3 \right )/\left ( 5\cdot 10^{-4} kg\cdot s/m\cdot s^2 \right )=2\cdot 10^5" /></a>
 Здесь значение динамической вязкости выбрано равным 0,0005 Па*с. Оно достаточно сильно зависит от температуры воды:
@@ -27,7 +28,7 @@
 <a href="https://www.codecogs.com/eqnedit.php?latex=Re_{cr}=\frac{56}{5\cdot&space;10^{-4}}=10^5" target="_blank"><img src="https://latex.codecogs.com/gif.latex?Re_{cr}=\frac{56}{5\cdot&space;10^{-4}}=10^5" title="Re_{cr}=\frac{56}{5\cdot 10^{-4}}=10^5" /></a>
 Видно, что для холодной воды значение числа Рейнольдса близко к критическому, а для теплосети можно считать, что зависимость трения от скорости квадратичная.
 В практических расчетах применяются две формулы для расчета коэффициента трения в законе Дарси:
-* Альтшуля 
+* Альтшуля - приближенная формула для всего диапазона Re
 <a href="https://www.codecogs.com/eqnedit.php?latex=\lambda&space;=0,11&space;\left(&space;\frac{K_e}{D}-\frac{68}{Re}&space;\right&space;)^{0.25}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\lambda&space;=0,11&space;\left(&space;\frac{K_e}{D}-\frac{68}{Re}&space;\right&space;)^{0.25}" title="\lambda =0,11 \left( \frac{K_e}{D}-\frac{68}{Re} \right )^{0.25}" /></a>
-* Прандтля-Никурадзе 
+* Прандтля-Никурадзе - формула для Re>Re_cr
 <a href="https://www.codecogs.com/eqnedit.php?latex=\lambda&space;=\left&space;(&space;1,14&space;&plus;&space;2lg&space;\frac{D}{K_e}&space;\right&space;)^{-2}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\lambda&space;=\left&space;(&space;1,14&space;&plus;&space;2lg&space;\frac{D}{K_e}&space;\right&space;)^{-2}" title="\lambda =\left ( 1,14 + 2lg \frac{D}{K_e} \right )^{-2}" /></a>
