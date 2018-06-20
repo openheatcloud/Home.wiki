@@ -47,6 +47,12 @@
 * Квадратичная зависимость от расхода
 * Порядок величины коэффициента
 Получающийся закон падения давления в зависимости от расхода для участков тепловой сети можно записать как
-<a href="https://www.codecogs.com/eqnedit.php?latex=\Delta&space;h=sH*V^2" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\Delta&space;h=sH*V^2" title="\Delta h=sH*V^2" /></a>
+<a href="https://www.codecogs.com/eqnedit.php?latex=\Delta&space;h=s_H(L&plus;L_e)V^2" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\Delta&space;h=s_H(L&plus;L_e)V^2" title="\Delta h=s_H(L+L_e)V^2" /></a>
 где 
 <a href="https://www.codecogs.com/eqnedit.php?latex=sH=\frac{A}{g}\frac{K_e^{0.25}}{D^{5.25}}=0.0091\frac{K_e^{0.25}}{D^{5.25}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?sH=\frac{A}{g}\frac{K_e^{0.25}}{D^{5.25}}=0.0091\frac{K_e^{0.25}}{D^{5.25}}" title="sH=\frac{A}{g}\frac{K_e^{0.25}}{D^{5.25}}=0.0091\frac{K_e^{0.25}}{D^{5.25}}" /></a>
+В данной формуле 
+* Ke в метрах - стандартное значение 0.0005 м = 0.5 мм
+* L и Le - в метрах. Le вычисляется как сумма эквивалентных длин для всех типов местных сопротивлений. В проектных расчетах принимается равной 40-50% от общей длины участка в зависимости от настроения проектировщика.
+* D в метрах - типовые диаметры находятся в диапазоне от 0.025 м (для внутридомовых сетей) до 1.2 м для магистралей, отходящих от ТЭЦ
+* Расход измеряется в куб.м в секунду
+* Падение давления &\Delta H; также получается в метрах.
