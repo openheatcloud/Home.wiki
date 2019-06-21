@@ -47,7 +47,7 @@
 Получающийся закон падения давления в зависимости от расхода для участков тепловой сети можно записать как
 <a href="https://www.codecogs.com/eqnedit.php?latex=\Delta&space;h=A(L&plus;L_e)V^2=s_HV^2" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\Delta&space;h=A(L&plus;L_e)V^2=s_HV^2" title="\Delta h=A(L+L_e)V^2=s_HV^2" /></a>
 где 
-<a href="https://www.codecogs.com/eqnedit.php?latex=s_H=A(L&plus;L_e)=0.0091(L&plus;L_e)\frac{K_e^{0.25}}{D^{5.25}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?sH=A(L&plus;L_e)=0.0091(L&plus;L_e)\frac{K_e^{0.25}}{D^{5.25}}" title="s_H=A(L+L_e)=0.0091(L+L_e)\frac{K_e^{0.25}}{D^{5.25}}" /></a>
+<a href="https://www.codecogs.com/eqnedit.php?latex=s_H=A(L&plus;L_e)=0.0091(L&plus;L_e)\frac{K_e^{0.25}}{D^{5.25}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?s_H=A(L&plus;L_e)=0.0091(L&plus;L_e)\frac{K_e^{0.25}}{D^{5.25}}" title="s_H=A(L+L_e)=0.0091(L+L_e)\frac{K_e^{0.25}}{D^{5.25}}" /></a>
 В данной формуле 
 * Ke в метрах - стандартное значение 0.0005 м = 0.5 мм
 * L и Le - в метрах. Le вычисляется как сумма эквивалентных длин для всех типов местных сопротивлений. В проектных расчетах принимается равной 40-50% от общей длины участка в зависимости от настроения проектировщика.
